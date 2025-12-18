@@ -1,0 +1,9 @@
+2024-11-01 10:25:30 INFO Usuario andres inició sesión
+2024-11-01 10:26:10 WARNING Intento fallido de login para usuario juan
+2024-11-01 10:26:11 ERROR No se pudo conectar a la base de datos
+2024-11-01 10:27:30 INFO Usuario juan cerró sesión
+2024-11-01 10:28:12 CRITICAL Múltiples intentos fallidos de login desde IP 192.168.1.50
+2024-11-01 10:30:00 INFO Usuario maria cambió su contraseña
+2024-11-01 10:31:22 ERROR Tiempo de respuesta excedido al consultar el API
+2024-11-01 10:32:45 WARNING Uso de CPU por encima del 85%
+2024-11-01 10:33:11 ERROR Nuevo error detectado

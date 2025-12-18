@@ -1,0 +1,6 @@
+REPORTE DE LOGS
+--------------------
+INFO: 3
+WARNING: 2
+ERROR: 3
+CRITICAL: 1
